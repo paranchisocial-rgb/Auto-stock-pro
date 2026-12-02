@@ -1,6 +1,6 @@
 /* Auto Stock Pro - Service Worker
-   Cache bumped to v4 (icons + index.html changed since v3). */
-const CACHE_VERSION = 'v4';
+   Cache bumped to v5 (index.html: backup + cloud sync added). */
+const CACHE_VERSION = 'v5';
 const CACHE_NAME = 'auto-stock-pro-' + CACHE_VERSION;
 
 const APP_SHELL = [
